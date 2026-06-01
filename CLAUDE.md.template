@@ -1,0 +1,21 @@
+# Project: [Client Name] - [what this project is]
+
+## Offer
+- What we sell them: [e.g. AI voice receptionist + lead routing]
+- Their customers / ICP: [who they serve]
+
+## Voice & Style Rules
+- No em dashes. Use hyphens or commas.
+- No rhetorical questions. No hype words.
+- Tone: [direct, friendly, expert]
+
+## Stack
+- [e.g. GHL, n8n, Retell, Supabase, Next.js on Vercel]
+
+## Working Rules
+- If stuck after 3 attempts, STOP and report the error. Do not loop.
+- Run tests before saying something works.
+- Ask before deleting or overwriting files.
+
+## Key File Locations
+- [where things live, so you do not search]
